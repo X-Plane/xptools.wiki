@@ -45,6 +45,3 @@ We use a JIRA bug database, [GatewayBugs](http://gatewaybugs.x-plane.com/secure/
 Also, these tools are open source for a reason! Check the bug base for feature or bug to work on, check the [developer blog](http://developer.x-plane.com) to see what current priorities are, or e-mail [Ben](mailto:ben@x-plane.com) for more help. Pull requests are done with the github pull requests page.
 
 Scenery Development tools do not currently support C++11. Commit only UNIX (LF) line endings.
-
-## Development Tutorials
-See more details as I write them.
