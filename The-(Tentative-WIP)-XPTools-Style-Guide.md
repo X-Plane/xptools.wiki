@@ -1,0 +1,29 @@
+# The (Tentative WIP) XPTools Style Guide
+
+XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
+
+## Formatting
+### Line Length
+Aim for 80 characters, 100 is okay too, stop at 120.
+
+### Non-ASCII Characters
+All identifiers must be in ASCII. Hard coded strings and characters featuring Unicode characters in code should be written with the C++ Unicode literal escape sequence and given a comment with the actual Unicode character and a description of it.
+
+**Good**
+
+```C++
+//â, latin small letter a with circumflex
+string facade_type = "ch\u00E2teauesque";
+```
+
+**Bad**
+
+```C++
+//â, latin small letter a with circumflex
+string façade_type = "châteauesque";
+```
+
+We can afford Unicode in comments to be trashed by an encoding change, not in source code.
+
+### Spaces vs. Tabs
+Use tabs to indent, spaces inside the rest of the line, even for spans of greater than 4 spaces.
