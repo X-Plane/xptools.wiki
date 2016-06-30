@@ -2,6 +2,7 @@
 
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
 
+
 ## Formatting
 ### Line Length
 Aim for 80 characters, 100 is okay too, stop at 120.
@@ -27,3 +28,8 @@ We can afford Unicode in comments to be trashed by an encoding change, not in so
 
 ### Spaces vs. Tabs
 Use tabs to indent, spaces inside the rest of the line, even for spans of greater than 4 spaces.
+
+## Method Declarations
+
+### Default Parameters
+Default parameters should go in the declaration instead of in the definition. This better communicates if there is or is not defaults set and the expected behavior of the method without having to look at the definition.
