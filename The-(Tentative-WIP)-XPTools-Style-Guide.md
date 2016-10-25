@@ -2,8 +2,14 @@
 
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
 
+## Commenting
+### // vs /**/
+Prefer C++ style comments (``//``) over C style comments (``/**/``) as C style comments don't nest. Use ``#if 0 ... #endif`` for disabling large chunks of code.
 
 ## Formatting
+### Line Endings
+Use Unix line endings only.
+
 ### Line Length
 Aim for 80 characters, 100 is okay too, stop at 120.
 
