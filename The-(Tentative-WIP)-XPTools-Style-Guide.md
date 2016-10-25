@@ -2,6 +2,10 @@
 
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
 
+## Headers
+## The #define Guard
+Header guards should be in the form of **FILE_NAME_IN_ALL_CAPS_H**. For example ``GUI_PopupButton.h``'s guard is ``GUI_POPUPBUTTON_H``. All caps, no extra spaces inserted between words. We do not use ``#pragma once``.
+
 ## Commenting
 ### // vs /**/
 Prefer C++ style comments (``//``) over C style comments (``/**/``) as C style comments don't nest. Use ``#if 0 ... #endif`` for disabling large chunks of code.
