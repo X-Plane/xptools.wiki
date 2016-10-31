@@ -6,7 +6,8 @@ XPTools is (as of writing) at least 11 years old, and has been primarily written
 ### C++ vs C-Style strings
 Going forward, always use C++ ``string``s instead of C-Style ``const char*`` strings. Update the existing APIs as is convenient.
 
-The only exception is for creating debug labels. For example 
+The only exception is for creating debug labels. For example:
+
 ``void make_a_widget_for_fred(int foo, xflt bar, const  char * debug_label);``
 
 ## Commenting
