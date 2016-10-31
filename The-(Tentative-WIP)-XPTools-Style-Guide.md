@@ -2,12 +2,15 @@
 
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
 
-## Headers
-## The #define Guard
-Header guards should be in the form of **FILE_NAME_IN_ALL_CAPS_H**. For example ``GUI_PopupButton.h``'s guard is ``GUI_POPUPBUTTON_H``. All caps, no extra spaces inserted between words. We do not use ``#pragma once``.
+## Data Types
+### C++ vs C-Style strings
+Going forward, always use C++ ``string``s instead of C-Style ``const char*``strings. Update the existing API's as is convenient.
+
+The only exception is for creating debug labels. For example 
+``void make_a_widget_for_fred(int foo, xflt bar, const  char * debug_label);``
 
 ## Commenting
-### // vs /**/
+### ``//`` vs ``/**/``
 Prefer C++ style comments (``//``) over C style comments (``/**/``) as C style comments don't nest. Use ``#if 0 ... #endif`` for disabling large chunks of code.
 
 ## Formatting
@@ -38,6 +41,10 @@ We can afford Unicode in comments to be trashed by an encoding change, not in so
 
 ### Spaces vs. Tabs
 Use tabs to indent, spaces inside the rest of the line, even for spans of greater than 4 spaces.
+
+## Headers
+## The #define Guard
+Header guards should be in the form of **FILE_NAME_IN_ALL_CAPS_H**. For example ``GUI_PopupButton.h``'s guard is ``GUI_POPUPBUTTON_H``. All caps, no extra spaces inserted between words. We do not use ``#pragma once``.
 
 ## Method Declarations
 
