@@ -14,6 +14,15 @@ The only exception is for creating debug labels. For example:
 ### ``//`` vs ``/**/``
 Prefer C++ style comments (``//``) over C style comments (``/**/``) as C style comments don't nest. Use ``#if 0 ... #endif`` for disabling large chunks of code.
 
+## Documentation
+### Place variable and method documentation comments on the line directly above their deceleration
+Place the comments describing the purpose of the variable or function above the deceleration of it. This supports most IDE's ability to take this line and show it in tool tips in addition to saving horizontal space.
+
+```
+//Pointer to the original WED_TaxiRoute in WED's data model
+WED_TaxiRoute* taxiroute_ptr;
+```
+
 ## Formatting
 ### Line Endings
 Use Unix line endings only.
