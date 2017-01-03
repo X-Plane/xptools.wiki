@@ -24,6 +24,33 @@ WED_TaxiRoute* taxiroute_ptr;
 ```
 
 ## Formatting
+### Conditional and Iteration Statement Brace Style
+Do not use brace-less ``if``'s, ``else``'s, ``for``'s, ``while``'s unless it makes the code exceptionally beautiful and elegant. This is a bug prevention decision.
+
+**Good**
+
+```C++
+if(x == 1)
+{
+   DoThing();
+}
+```
+
+**Bad**
+
+```C++
+if(x == 1)
+   DoThing();
+```
+
+Single line statements such as
+
+```C++
+if(x == 1) Func();
+```
+
+are **absolutely prohibited** due to the difficulty of placing a breakpoint on the expression following the selection or iteration statement.
+
 ### Line Endings
 Use Unix line endings only.
 
