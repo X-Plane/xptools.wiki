@@ -3,6 +3,11 @@
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules.
 
 ## Data Types
+### ``bool`` vs ``int``
+Under the "say what you mean principle", use the ``bool`` datatype for values that will be true or false and ``int`` for numeric values.
+
+Given WED's lack of code documentation having returning a boolean over a 0 or 1 is more clear about the methods usage. It also discourages the use of returning hard coded and brittle, and likely undocumented, error codes instead of using an enum.
+
 ### C++ vs C-Style strings
 Going forward, always use C++ ``string``s instead of C-Style ``const char*`` strings. Update the existing APIs as is convenient.
 
