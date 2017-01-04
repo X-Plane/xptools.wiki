@@ -6,7 +6,7 @@ XPTools is (as of writing) at least 11 years old, and has been primarily written
 ### ``bool`` vs ``int``
 Under the "say what you mean principle", use the ``bool`` datatype for values that will be true or false and ``int`` for numeric values.
 
-Given WED's lack of code documentation having returning a boolean over a 0 or 1 is more clear about the methods usage. It also discourages the use of returning hard coded and brittle, and likely undocumented, error codes instead of using an enum.
+Given WED's lack of code documentation, returning a boolean over a 0 or 1 is more clear. It also discourages the use of returning hard coded and brittle (and likely undocumented) error codes instead of using an enum or other safer constructs.
 
 ### C++ vs C-Style strings
 Going forward, always use C++ ``string``s instead of C-Style ``const char*`` strings. Update the existing APIs as is convenient.
