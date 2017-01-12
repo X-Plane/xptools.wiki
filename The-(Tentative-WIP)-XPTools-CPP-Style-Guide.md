@@ -1,4 +1,4 @@
-# The (Tentative WIP) XPTools Style Guide
+# The (Tentative WIP) XPTools CPP Style Guide
 
 XPTools is (as of writing) at least 11 years old, and has been primarily written by one author (bsupnik.) As such there are multiple coding styles used throughout the code base. Going forward we want to develop a uniform style guide to follow and adopt a static code analysis formatter to enforce it. Until then, here is a tentative style guide for new code. Be locally consistent above using new rules. (Note: Some of the content of this guide is take from Google's C++ style guide, however **there are changes to be aware of!**)
 
