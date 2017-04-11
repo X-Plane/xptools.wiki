@@ -144,10 +144,17 @@ We can afford Unicode in comments to be trashed by an encoding change, not in so
 Use tabs to indent, spaces inside the rest of the line, even for spans of greater than 4 spaces.
 
 ## Headers
-## The #define Guard
+### The #define Guard
 Header guards should be in the form of **FILE_NAME_IN_ALL_CAPS_H**. For example ``GUI_PopupButton.h``'s guard is ``GUI_POPUPBUTTON_H``. All caps, no extra spaces inserted between words. We do not use ``#pragma once``.
 
+## Class Declarations
+### Declaration Order
+Put the public interface portion first, followed by protected members, and finally private members. Within each order, group by related purpose and order alphabetically. Use newlines and comments between sections to mark them. Inherited functions should be especially grouped together and marked, with a comment above saying which class they originate from. Omit empty sections.
+
+[//]: # (TODO: Define order of types, functions, constructors, friend functions)
+
 ## Method Declarations
+[//]: # (TODO: This make this section)
 
 ### Default Parameters
 Default parameters should go in the declaration instead of in the definition. This better communicates if there is or is not defaults set and the expected behavior of the method without having to look at the definition.
